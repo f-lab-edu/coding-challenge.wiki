@@ -17,7 +17,7 @@
 
 - 관리자에게 문제 정보를 입력 받아 문제를 생성한다. 
 - 사용자에게 코드를 입력받아 테스트한다. 
-- 사용자의 코드를 실행한다. - [Issue로 이동](https://github.com/f-lab-edu/coding-challenge/issues/2)
+- 사용자의 코드를 실행한다. - [Issue #2](https://github.com/f-lab-edu/coding-challenge/issues/2)
 
 ### 프로그래밍 요구사항
 
