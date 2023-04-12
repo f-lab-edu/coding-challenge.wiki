@@ -1,13 +1,6 @@
 
 ### [this-is-spear](#)
 
-
-#### PR 후 회고
-
-<ul>
-  <li><a href="https://github.com/this-is-spear/coding-challenge/wiki/2022-04-12-:-%EA%B5%AC%ED%98%84-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[2022-04-12] : 구현 환경 설정 회고록</a></li>
-</ul>
-
 #### 궁금해서!
 
 <ul>
