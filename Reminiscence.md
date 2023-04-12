@@ -1,18 +1,4 @@
-
-## 2023-04-08
-
-### Fact
-
-- 첫 번째 요구사항에 따라 이벤트 흐름을 정리했다.
-- 생명 주기를 기준으로 애그리거트를 분리했다.
-
-<img width="800" src="https://user-images.githubusercontent.com/92219795/230631865-3aa87aae-8e58-4ec2-8540-606c73e7f676.png"/>
-
-### Feeling
-
-- 애그리거트 간 전달해야하는 정보를 식별하기 어려웠다.
-- 도메인을 잘 분리해서 수정 범위를 줄이기 위해서는 학습이 필요하다는 걸 느꼈다.
-
-### Affirmation
-
-- DDD를 이해하고 적용해보는 정리 글을 작성하자.
+  <ul>
+   <li><a href="https://github.com/this-is-spear/coding-challenge/wiki/%5B2023_04_08%5D-First-Iteration%EC%97%90%EC%84%9C-%EB%8F%84%EB%A9%94%EC%9D%B8-%EA%B4%80%EB%A6%AC">[2023-04-08] : First Iteration에서 도메인 관리</a></li>
+   <li><a href="https://github.com/this-is-spear/coding-challenge/wiki/%5B2023_04_12%5D-%EA%B5%AC%ED%98%84-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[2023-04-12] : 구현 환경 설정 회고록</a></li>
+  </ul>
